@@ -1,0 +1,25 @@
+h1. 基础软件安装
+
+"JDK":http://java.sun.com - 目前我们使用jdk-8。
+
+h2. 开发工具
+
+"Eclipse":http://www.eclipse.org - 可安装最新的稳定版本尝试，注意下载的输J2ee版本。
+
+h2. 其他
+
+"Maven":http://maven.apache.org/ -项目构建工具.
+
+"Git":https://git-scm.com/download/ - 版本控制
+
+"SQLyog":http://sqlyog.en.softonic.com/ - Mysql数据库链接工具.
+
+"Xmanager":https://www.baidu.com/ -服务器远程链接工具。
+
+"Visual paradigm":https://www.visual-paradigm.com/download/ - UML设计工具
+
+"Wireshark":http://www.WireShark.org - 抓包工具，可抓获网络交互的报文，对于查找问题十分有效。
+
+"Firefox":http://www.mozilla.org/en-US/firefox/all.html - 必备浏览器，安装后要安装插件Poster，Tamper，Firebug,是用来调试和测试的。
+
+"Notepad++":http://notepad-plus-plus.org/ -文本编辑工具
