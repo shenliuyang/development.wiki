@@ -10,7 +10,7 @@ h3. 字符集
 
 h3. 代码格式设置概述
 
-# 导入代码格式与Cleanup规则（Preferences->Java Code Style，"Formatter文件":http://123.57.144.13/redmine/attachments/download/48/formatter-profile.xml "Cleanup文件":http://123.57.144.13/redmine/attachments/download/47/cleanup-profile.xml）.
+# 导入代码格式与Cleanup规则（Preferences->Java Code Style, "Formatter文件":https://github.com/shenliuyang/development/blob/master/formatter-profile.xml "Cleanup文件":https://github.com/shenliuyang/development/blob/master/cleanup-profile.xml ）.
 # 手工修改warning设置 （Preferences-> Java->Compiler->Warining)，修改详细规则见后面的"Java->Compiler->Warining".
 # 设置保存代码时的自动操作， 包括：format source code->all lines，与Organize  Imports。(Preference->Java->Editor->SaveAction)
 # 调整与输入法切换 冲突的内容助手热键.(Preference->General->Keys, 找到CoAssistntent , 改为诸如Shift+Space，习惯了用Alt+/的也可以不改)
