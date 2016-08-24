@@ -22,7 +22,7 @@ h3. 配置详情
 
 h4. 修改详情
 
-# 在 Windows->Preferences->Java Code Style的Formatter 和 Cleanup 中导入"Formatter设置文件":http://123.57.144.13/redmine/attachments/download/48/formatter-profile.xml "cleanup-profile设置文件":http://123.57.144.13/redmine/attachments/download/47/cleanup-profile.xml
+# 在 Windows->Preferences->Java Code Style的Formatter 和 Cleanup 中导入 "Formatter设置文件":https://github.com/shenliuyang/development/blob/master/formatter-profile.xml "cleanup-profile设置文件":https://github.com/shenliuyang/development/blob/master/cleanup-profile.xml 
 # 修改Preference->General->Keys ，调整与输入法切换冲突的内容助手热键， 找到Content Assist, 改为诸如Shift+Space
 # 修改Windows->Preference->Java->Editor->SaveAction, 选择Format Source Code，Formate All Codes，与Organize Imports
 # 修改Windows->Preferences->XML->XML Files->Editor  ,增加到120字符
