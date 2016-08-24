@@ -1,0 +1,47 @@
+h1. Quick Start
+
+在开始此练习之前请确保已阅读并理解前面的"开发规约"和"知识点"基础部分，按照规约和对知识点的理解完成此整个练习。
+
+h2. 基础软件安装
+
+# 安装"gradle3.0":https://gradle.org
+# 安装Jdk-8.0.x以上版本
+# 安装"Eclipse 3.7.x":http://www.eclipse.org 以上版本
+# 安装"Eclipse git plugin":http://www.eclipse.org/egit/download/
+
+h2. 获取Tutorial Skeleton
+
+<pre>
+git  http://123.57.228.174/shenliuyang/tutorial.git 
+</pre>
+
+h2. 范例工程Layout
+
+<pre>
+tutorial
+  |
+  |--tutorial-bean
+  |
+  |--tutorial-dao
+  |
+  |--tutorial-service
+  |
+  |--tutorial-webapp
+</pre>
+
+如上图所示，生成的范例工程包含以上四个模块:
+# tutorial-bean模块包含所有必须的Entity对象
+# tutorial-dao模块是基于Spring Data jpa提供数据接口
+# tutorial-service提供一切service，utils
+# tutorial-webapp模块是通用的可部署的Web程序。
+
+h2. 构建工程
+
+使用mave命令构建工程
+
+<pre>
+mvn clean install
+mvn eclipse:eclipse
+</pre>
+
+使用Idea和NetBeans的可以用类似命令生成相应IDE的工程，使用Eclipse的导入工程的功能（File->Import...->General->Existing Projects into Workspace）完成已生成工程的导入。
