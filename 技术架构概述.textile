@@ -4,18 +4,16 @@ h1. 技术架构概述
 # Web端使用Spring MVC；
 # API层使用Spring MVC 实现REST风格；
 # 服务层使用Spring Beans；
-# Dao使用mybatis和Hibernate4,以及 "spring-data-jpa":http://projects.spring.io/spring-data-jpa/；
-# 数据层使用Hibernate4(JPA)；
-# 页面使用html, JQuery, Freemarker等技术实现；
-# 使用ace admin实现管理系统页面风格,实现响应式布局 "ace admin":http://ace.jeka.by；
-# Security中间件由apache shiro 实现，"Apache Shiro":http://shiro.apache.org；
+# Dao使用 "spring-data-jpa":http://projects.spring.io/spring-data-jpa/
+# 页面使用html, JQuery, Bootstrap等技术实现；
+# 使用Bootstrap实现管理系统页面风格;
+# Security中间件由apache shiro 实现, "Apache Shiro":http://shiro.apache.org
 # 使用面向对象的思维来解决问题，即从对象到数据库；
 # 使用JSR-303 Validation做后台服务器校验；
 # 使用weixin-java-tools做为微信java SDK "weixin-java-tools":https://github.com/chanjarster/weixin-java-tools/wiki；
 # 提倡使用多种优秀的编程支持框架，例如Apache的commons framework，google的guava，并建立自己的Utils框架提供其中未实现的通用功能，NumberUtils, CollectionUtils, StringUtils, DateUtils等；
-# 使用maven3进行项目构建；
+# 使用gradle3进行项目构建；
 # 使用Jenkins做持续集成；
 # 以JUnit单元测试为基础，支持Dao层，Service层到Web层的单元测试，每一层都提供BaseTest作为单元测试基类；
-# 使用CodeGenerate做生成代码工具,支持根据对象或者数据表生成代码；
 
 初学者以使用为主，学会使用后再循序渐进的了解原理。
