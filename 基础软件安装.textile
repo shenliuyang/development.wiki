@@ -8,9 +8,11 @@ h2. 开发工具
 
 h2. 其他
 
-"Maven":http://maven.apache.org/ -项目构建工具.
+"Gralde":https://www.gradle.org/ -项目构建工具.
 
 "Git":https://git-scm.com/download/ - 版本控制
+
+"EclipseGitPlugin":http://projects.eclipse.org/projects/tools.buildship/downloads 编辑器Git插件
 
 "SQLyog":http://sqlyog.en.softonic.com/ - Mysql数据库链接工具.
 
