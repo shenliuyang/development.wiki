@@ -57,17 +57,17 @@ h5. 可选增加cleanup
 h4. Java->Compiler->Warining
 
 Code Style:
-> 增加Access  to non-accessible member of enclosing type，Parameter assignment
+* 增加Access  to non-accessible member of enclosing type，Parameter assignment
+
 Potential programming problem
+* 增加全部，除Boxing and UnBoxing
 
-> 增加全部，除Boxing and UnBoxing
 Name shadowing and confict
+* 增加全部
 
-> 增加全部
 Unecessary Code
+* 增加全部，除Unecessary else
 
-> 增加全部，除Unecessary else
 Annoatation
-
-> 增加全部
+* 增加全部
 
