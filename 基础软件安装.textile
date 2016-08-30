@@ -25,3 +25,7 @@ h2. 其他
 "Firefox":http://www.mozilla.org/en-US/firefox/all.html - 必备浏览器，安装后要安装插件Poster，Tamper，Firebug,是用来调试和测试的。
 
 "Notepad++":http://notepad-plus-plus.org/ -文本编辑工具
+
+"GIT客户端":https://tortoisegit.org/download/  可视化git客户端
+
+"问题跟踪":https://code.google.com/archive/p/turtlemine/downloads tortoise git svn redmine的问题跟踪插件
