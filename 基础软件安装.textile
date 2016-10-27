@@ -4,7 +4,7 @@ h1. 基础软件安装
 
 h2. 开发工具
 
-"Eclipse":http://www.eclipse.org - 可安装最新的稳定版本尝试，注意下载的输J2ee版本。
+"Eclipse":http://www.eclipse.org - 可安装最新的稳定版本尝试，注意下载的需J2EE版本。
 
 h2. 其他
 
