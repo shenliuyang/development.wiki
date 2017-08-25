@@ -12,20 +12,6 @@ h2. 其他
 
 "Git":https://git-scm.com/download/ - 版本控制
 
-"EclipseGitPlugin":http://projects.eclipse.org/projects/tools.buildship/downloads 编辑器Git插件
-
-"SQLyog":http://sqlyog.en.softonic.com/ - Mysql数据库链接工具.
-
-"Xmanager":https://www.baidu.com/ -服务器远程链接工具。
-
 "Visual paradigm":https://www.visual-paradigm.com/download/ - UML设计工具
 
-"Wireshark":http://www.WireShark.org - 抓包工具，可抓获网络交互的报文，对于查找问题十分有效。
-
-"Firefox":http://www.mozilla.org/en-US/firefox/all.html - 必备浏览器，安装后要安装插件Poster，Tamper，Firebug,是用来调试和测试的。
-
 "Notepad++":http://notepad-plus-plus.org/ -文本编辑工具
-
-"GIT客户端":https://tortoisegit.org/download/  可视化git客户端
-
-"问题跟踪":https://code.google.com/archive/p/turtlemine/downloads tortoise git svn redmine的问题跟踪插件
