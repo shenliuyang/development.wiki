@@ -37,7 +37,16 @@ Assert.assertFalse("获取的订单列表不能为空", orders.isEmpty());
 
 h2. 打印输出规则
 
-虽然Logger一篇中已经讲述了代码中不允许使用System.out和e.printStackTrace，必须使用logger.debug/info/warn/error来打印输出，但各个开发人员仍然屡犯不止，在此再次强调一下，必须使用logger来打印输出，使用的方法请参考Logger一篇的内容。
+虽然Logger一篇中已经讲述了代码中不允许使用System.out和e.printStackTrace，必须使用logger.debug/info/warn/error来打印输出，但各个开发人员仍然屡犯不止，在此再次强调一下，必须使用logger来打印输出。
+
+# DEBUG  开发周期调试日志。
+## 记录查询条件，查询结果数量，查询结果等。
+# INFO 重要信息记录日志
+## 记录新增，修改，删除等信息。
+# WARN 警告信息记录日志
+## 记录出现非预期结果信息。
+# ERROR 错误信息记录日志
+## 所有异常信息统一采用error输出
 
 h2. 建立SessionFacade层，统一调用各个Service，提供前台综合性的业务接口
 
