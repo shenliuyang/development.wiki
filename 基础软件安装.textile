@@ -4,7 +4,7 @@ h1. 基础软件安装
 
 h2. 开发工具
 
-"Eclipse":http://www.eclipse.org - 可安装最新的稳定版本尝试，注意下载的需J2EE版本。
+"Idea":https://www.jetbrains.com/idea/download/#section=windows - 可安装最新的稳定版本尝试，注意下载社区版本。
 
 h2. 其他
 
