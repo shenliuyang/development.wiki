@@ -8,3 +8,8 @@ h3. == 和 equals重要性
 ** 项目开发中，肯定又不少人这么使用过。 有时候单元测试成功通过，线上确跑出问题。
 ** String,Long,Integer  java对这三种（至少三种，还有其它的我没具体了解） 类型的对象会有缓存，通常我们定义一个 String a = "abc"; Integer b=1; Long c =2L;  以上三对象都会被缓存到常量池中，但是String有点不同， 它会缓存所有这样定义的对象。 Integer和Long会又缓存区间，（-128到127）也就是 Long a=1000L;Long b=1000L; System.out.pritnln(a==b);这时候输出的是false
 ** 在特殊的情况下我们会调整java缓存来阻止更多的对象被new。 -XX:AutoBoxCacheMax=5000（不一定在所有jvm上生效）  这时候 Long a=5000L;Long b=5000L; 他们两是绝对相等的。 
+
+h3. 谨慎重写hashCode 与 equals方法
+
+** 通常我们会在实体类中重写hashCode与equals方法用来比较两对象是否相同。 小伙伴们用eclipse和idea生成这两方法时是不是索性全选属性？ 
+** hashCode 如果是动态的，那么你将遭受噩梦。 比如你把A对象放入hashSet集合，后续又修改了其中的某一个属性值，恰巧hashCode生成需要这个属性。  那当你判断这个对象是否存在的时候，不好意思我只能告诉你这个对象在hashSet中不存在。（具体去看HashMap实现）
