@@ -17,4 +17,4 @@ h3. 谨慎重写hashCode 与 equals方法
 h3. Spring神奇的ModelAttribute 
 
 ** 2018-03-22 今天遇到spring modelAttribute的坑了，应该是我对spring不够深入了解。 触发了习惯大于配置的坑.
-** UserController save时对象会自动从modelAttribute中映射，OrganizationController save时对象缺没有跟modelAttribute映射。 这个问题就让我恼火啦，搞了半天找到问题了 只要你@ModelAttribute("user") 名字跟实体类名相同(不管大小写) 那么save时会自动映射modelAttribute （不加注解的情况下）
+** UserController save时对象会自动从modelAttribute中映射，OrganizationController save时对象缺没有跟modelAttribute映射。 这个问题就让我恼火啦，搞了半天找到问题了 只要你@ModelAttribute("user") 名字跟实体类名相同(不管大小写) 那么save时会自动映射modelAttribute （不加注解的情况下） 而我另外一个写的是@ModelAttribute("org")不是@ModelAttribute("organization") 从而导致映射失败。
