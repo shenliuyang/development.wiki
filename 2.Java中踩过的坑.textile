@@ -12,4 +12,4 @@ h3. == 和 equals重要性
 h3. 谨慎重写hashCode 与 equals方法
 
 ** 通常我们会在实体类中重写hashCode与equals方法用来比较两对象是否相同。 小伙伴们用eclipse和idea生成这两方法时是不是索性全选属性？ 
-** hashCode 如果是动态的，那么你将遭受噩梦。 比如你把A对象放入hashSet集合，后续又修改了其中的某一个属性值，恰巧hashCode生成需要这个属性。  那当你判断这个对象是否存在的时候，不好意思我只能告诉你这个对象在hashSet中不存在。（具体去看HashMap实现）
+** hashCode 如果是动态的，那么你将遭受噩梦。 比如你把A对象放入hashSet集合，后续又修改了其中的某一个属性值，恰巧hashCode生成需要这个属性。  那当你判断这个对象是否存在的时候，不好意思我只能告诉你这个对象在hashSet中不存在（但是HashSet的size还是没变哦）。（具体去看HashMap实现）
