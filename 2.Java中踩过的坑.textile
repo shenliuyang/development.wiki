@@ -13,3 +13,8 @@ h3. 谨慎重写hashCode 与 equals方法
 
 ** 通常我们会在实体类中重写hashCode与equals方法用来比较两对象是否相同。 小伙伴们用eclipse和idea生成这两方法时是不是索性全选属性？ 
 ** hashCode 如果是动态的，那么你将遭受噩梦。 比如你把A对象放入hashSet集合，后续又修改了其中的某一个属性值，恰巧hashCode生成需要这个属性。  那当你判断这个对象是否存在的时候，不好意思我只能告诉你这个对象在hashSet中不存在（但是HashSet的size还是没变哦）。（具体去看HashMap实现）
+
+h3. Spring神奇的ModelAttribute 
+
+** 2018-03-22 今天遇到spring modelAttribute的坑了，应该是我对spring不够深入了解。 触发了习惯大于配置的坑.
+** UserController save时对象会自动从modelAttribute中映射，OrganizationController save时对象缺没有跟modelAttribute映射。 这个问题就让我恼火啦，搞了半天找到问题了 只要你@ModelAttribute("user") 名字跟实体类名相同(不管大小写) 那么save时会自动映射modelAttribute （不加注解的情况下）
