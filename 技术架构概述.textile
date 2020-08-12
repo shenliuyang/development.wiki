@@ -5,14 +5,11 @@ h1. 技术架构概述
 # API层使用Spring MVC 实现REST风格；
 # 服务层使用Spring Beans；
 # Dao使用 "spring-data-jpa":http://projects.spring.io/spring-data-jpa/
-# 页面使用html, JQuery, Bootstrap等技术实现；
-# 使用Bootstrap实现管理系统页面风格;
-# Security中间件由apache shiro 实现, "Apache Shiro":http://shiro.apache.org
 # 使用面向对象的思维来解决问题，即从对象到数据库；
 # 使用JSR-303 Validation做后台服务器校验；
 # 使用weixin-java-tools做为微信java SDK "weixin-java-tools":https://github.com/chanjarster/weixin-java-tools/wiki；
 # 提倡使用多种优秀的编程支持框架，例如Apache的commons framework，google的guava，并建立自己的Utils框架提供其中未实现的通用功能，NumberUtils, CollectionUtils, StringUtils, DateUtils等；
-# 使用gradle4.4进行项目构建；
+# 使用gradle 6.5.1进行项目构建；
 # 使用Jenkins做持续集成；
 # 以JUnit单元测试为基础，支持Dao层，Service层到Web层的单元测试，每一层都提供BaseTest作为单元测试基类；
 
