@@ -16,4 +16,4 @@ h2. 其他
 
 "Notepad++":http://notepad-plus-plus.org/ -文本编辑工具
 
-"Docker":https://docs.docker.com/get-docker/ -容器
+"Docker":https://docs.docker.com/get-docker/ -容器(Win10 2004以上版本)
