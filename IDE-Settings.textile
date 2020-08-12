@@ -75,5 +75,5 @@ h2. idea 配置
 
 h3. 插件配置
 
-# File-Settings-plugins search in repository   "SaveAction" install and restart idea
+# File-Settings-plugins search in repository   "SaveAction","Lombok" install and restart idea
 # File-Settings SaveAction. 勾选"Activate save actions on save", "Organize imports" "Reformat file"
