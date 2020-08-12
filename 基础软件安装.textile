@@ -1,6 +1,6 @@
 h1. 基础软件安装
 
-"JDK":http://java.sun.com - 目前我们使用JDK-1.8。
+"JDK":https://adoptopenjdk.net/ - 目前我们使用JDK-1.8。
 
 h2. 开发工具
 
