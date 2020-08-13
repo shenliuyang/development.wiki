@@ -1,0 +1,41 @@
+h1. 第三方上传客户行为数据接口
+
+h3. URL
+
+"https://server:port/collector/async-batch/{operateType}/{dataKey}/{channelNo}":http 
+
+h3. Format
+
+JSON
+
+h3. Request Method
+
+POST
+
+h3. Auth Required
+
+false
+
+h3. PathVariable
+
+|name|description|required|
+|operateType|操作类型(INSERT,UPDATE)|true|
+|dataKey|经加密的objectInfoCode的值|true|
+|channelNo|第三方渠道号|true|
+
+h3. RequestBody
+
+[{uuid:"客户加密后的值",anykey:"任意键值对"}]
+
+h3. Sample
+
+h4. request
+
+bc. POST https://server:port/collector/async-batch/INSERT/XXXXX/XXXXX
+Accept: application/json
+Content-Type: application/json
+RequestBody: [{uuid:"xxx",requestPage:"/xxx/xxx",inPageTime:13213123123123,outPageTime:123123123123132}]
+
+h4. response
+
+bc. {status:"SUCCESS",data:1}
