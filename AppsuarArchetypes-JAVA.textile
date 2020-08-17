@@ -16,8 +16,7 @@ h3. 技术架构简介
 
 h3. 克隆基础项目到本地并编译
 
-# (可能因为国内网络问题导致下载失败, 请重试几次)
-# 执行命令 "git clone https://github.com/shenliuyang/appsugar-web-archetypes-kotlin.git"
+# 执行命令 "git clone https://gitee.com/shenliuyang/sand-box.git"
 # 待克隆完成后,执行进入目录命令 " cd appsugar-web-archetypes-kotlin/"
 # 进入该项目后执行编译命令  windows: "gradle build" linux-mac "gradle build"
 # 第一次编译会消耗很多时间,系统需要下载对应编译工具与项目所依赖的jar包. 
