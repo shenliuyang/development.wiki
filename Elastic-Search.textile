@@ -1,0 +1,13 @@
+h1. Elastic-Search注意点
+
+h2. Heap: Sizing and Swapping
+
+** 别给jvm开辟超过31G的内存.
+** -Xms10g -Xmx10g 固定堆内存,防止jvm动态改变大小
+** 把单台机器的一半内存留给Lucene 
+** 禁用机器交换空间sudo swapoff -a
+
+h2. File Descriptors and MMap
+
+** 临时设置map个数sysctl -w vm.max_map_count=262144
+** 永久性设置vm.max_map_count setting in your /etc/sysctl.conf
