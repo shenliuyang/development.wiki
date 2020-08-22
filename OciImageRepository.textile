@@ -4,19 +4,18 @@ h1. 部署Nexus3用做镜像仓库
 h2. 软件要求
 
 # 独立于k3s集群外的机器(网络互通)
-# CPU最少4核心 建议8核心
-# 内存最少8G  建议 16G
-# 拥有最少100G可用磁盘空间(最好准备1T,随着仓库里版本的递增使用磁盘越多.)
+# 因为我们只用来做镜像仓库,所以对机器的配置没什么要求,4核8G内存足以.  硬盘空间大一点即可.
 # 安装JDK 1.8版本
 # 非ROOT运行
 # 更多配置请 "参照官方配置":https://help.sonatype.com/repomanager3/installation/system-requirements#SystemRequirements-InstanceMemorySizingProfiles/
 # "下载运行包":http://download.sonatype.com/nexus/3/nexus-3.26.1-02-unix.tar.gz
 # 解压运行包至/opt/
+# 配置数据存放位置 bin/nexus.vmoptions
 # 测试性启动 bin目录下执行 ./nexus run
 # 后台启动 ./nexus start 以及更多命令start, stop, restart, force-reload ,status 
+# 第一次进入nexus 管理界面 ip:8081  要求输入账号密码, 账号为admin 密码提示服务器上对应文件中存放.
 
-h2.
+h2. 配置镜像仓库与用户
 
-# 第一次进入nexus 管理界面 ip:8080 设置管理员账号密码
 # 创建docker 仓库以http方式进行服务
 # 管理用户,创建用户并赋权访问仓库
