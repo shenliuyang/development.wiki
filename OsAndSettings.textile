@@ -1,0 +1,7 @@
+h1. 操作系统要求与设置
+
+# 确保操作系统是ubuntu 16.4以上版本
+# 设置系统最大文件描述符个数fs.file-max = 1000000 in your /etc/sysctl.conf
+# sudo sysctl -p 加载系统配置,使系统描述符生效
+# 设置每个应用可使用文件符个数sudo bash -c “echo ‘* – nofile 65535’ >> /etc/security/limits.conf” 
+# 注销用户后再登录使上一个设置生效
