@@ -16,6 +16,11 @@ pre. mirrors:
 pre. k3s to /usr/local/bin/k3s
 k3s-airgap-images-amd64.tar to /var/lib/rancher/k3s/agent/images/
 
-[[k3s_install.sh]] 复制安装脚本
+# 复制安装 "脚本":https://raw.githubusercontent.com/rancher/k3s/master/install.sh 到每台节点机器上
+
+h2. 安装k3s主节点(推荐3台主节点,注意主节点不运行服务,只负责操控,所以cpu4核内存8G即可)
+
+# 预设定token,后续确保其他节点能正确连接到该集群
+
 
 
