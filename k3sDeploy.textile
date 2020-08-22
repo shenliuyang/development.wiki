@@ -1,0 +1,21 @@
+h1. 部署k3s
+
+h2. 创建配置文件
+
+# 创建一个registries.yaml 包含以下内容,存放于所有集群节点机器/etc/rancher/k3s/
+
+pre. mirrors:
+  docker.io:
+    endpoint:
+      - "http://nexus_ip:docker_port"
+
+# 下载 "k3s":https://github.com/rancher/k3s/releases/download/v1.18.8%2Bk3s1/k3s 执行文件与依赖核心 "镜像":https://github.com/rancher/k3s/releases/download/v1.18.8%2Bk3s1/k3s-airgap-images-amd64.tar
+
+# 拷贝下载依赖到集群节点所有机器上
+
+pre. k3s to /usr/local/bin/k3s
+k3s-airgap-images-amd64.tar to /var/lib/rancher/k3s/agent/images/
+
+[[k3s_install.sh]] 复制安装脚本
+
+
