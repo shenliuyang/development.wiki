@@ -3,3 +3,5 @@ h1. 部署k3s到内网
 [[OsAndSettings]]操作系统要求以及配置
 
 [[OciImageRepository]]部署镜像仓库软件
+
+[[k3sDeploy]] 部署k3s服务
