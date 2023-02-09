@@ -22,7 +22,7 @@ h2. 基金基本信息表表(pvn_fund_info)新增修改监听
 |fund_name||
 |fund_short_name||
 |primary_benchmark_id||
-|primary_benchmark|通过私募排排中primary_benchmark_id和pvn_indexes_profile中index_id找到index_name|
+|primary_benchmark|通过primary_benchmark_id和pvn_indexes_profile中index_id找到index_name  新增的时候填入值|
 |secondary_benchmark||
 |register_number||
 |register_date||
