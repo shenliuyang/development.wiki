@@ -1,0 +1,26 @@
+h1. 私募排排数据库表数据变动监听与映射
+
+h2. 基金基本信息表表(pvn_fund_info)新增修改删除监听
+
+* 说明: *监听pvn_fund_info表的新增修改事件并更新到业务表中(p_fund_info)*
+* 优先级: 紧急
+* 功能需求:
+
+* 主执行者: 系统本身
+* 层次: 系统目标
+* 前置条件: 无
+* 触发事件: 监听到 pvn_fund_info表发生改变
+* 主成功场景:
+
+# 系统监听到pvn_fund_info表数据有变动
+# 传入参数(fund_id私募排排的基金id)调用第三方关联算法包  
+# 根据第三方算法包返回的信息(fund_id:业务表基金id,{p_fund_info_unique},Statue:更新or新增) 更新 p_fund_info_unique,p_fund_info 或新增 p_fund_info 信息.
+
+*表结构关联关系(pvn_fund_info 与 p_fund_info  映射的字段名称相同):
+
+|字段名称|特殊处理|
+|fund_name||
+|fund_short_name||
+|primary_benchmark_id||
+|||
+|||
